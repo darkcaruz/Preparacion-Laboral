@@ -30,3 +30,14 @@ En GitHub: **Settings > Pages > Build and deployment > Deploy from a branch**, e
 - No se exige RUT ni datos sensibles. Evitar compartir credenciales.
 - El cronómetro se basa en el reloj del dispositivo y no es antifraude.
 - Con conexión intermitente pueden quedar cambios pendientes; el estado local del navegador sirve de respaldo.
+
+## Módulo concurso INH – Contador(a) Auditor(a)
+
+Preparación según las bases del concurso INH (Resolución Exenta 281, páginas 4–9). Incluye:
+- 98 preguntas originales: 90 técnicas agrupadas en 10 temas, más 8 situaciones de competencias.
+- 11 fichas de estudio con fuentes oficiales, casos desarrollados, práctica libre y retroalimentación.
+- Simulacro técnico aleatorio de 50 preguntas (5 por tema técnico), 60 minutos propuestos, escala 0/10/15 puntos según los umbrales de las bases.
+- Historial y repaso de errores del módulo utilizando la persistencia existente. Los resultados INH se mantienen separados del panel G1b.
+- 13 preguntas para ensayo de entrevista STAR, checklist de antecedentes y estimación de las cinco etapas. Las respuestas STAR y checklist no se envían al servidor.
+
+No reproduce SIGFE ni pruebas oficiales; la duración del simulacro es una decisión didáctica, no un requisito de las bases. El contenido normativo es orientativo: revisar las versiones oficiales vigentes en los enlaces del módulo. Las preguntas no acreditan competencias ni sustituyen capacitación certificada.
